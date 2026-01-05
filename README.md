@@ -1,1 +1,16 @@
-# python-program-yto-check-whether-the-given-program-is-multiplke-of-5-or-7
+PROGRAM:
+
+
+number = int(input("Enter an integer: "))
+if((number%5==0)and(number%7==0)):
+    print(number, "is a multiple of both 5 and 7")
+else:
+  print(number, "is not a multiple of both 5 and 7")
+
+
+
+
+OUTPUT:
+
+Enter an integer: 3
+3 is not a multiple of both 5 and 7
