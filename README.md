@@ -1,0 +1,1 @@
+# python-program-yto-check-whether-the-given-program-is-multiplke-of-5-or-7
